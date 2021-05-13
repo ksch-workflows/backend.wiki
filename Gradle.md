@@ -1,1 +1,3 @@
 - https://docs.spring.io/spring-boot/docs/2.4.5/gradle-plugin/reference/htmlsingle/
+- https://github.com/spring-projects/spring-boot/tree/main/spring-boot-project/spring-boot-tools/spring-boot-gradle-plugin
+- https://github.com/gradle/gradle/blob/c176d3dab6b301baac15615ac853acddcfcb0f98/subprojects/docs/src/snippets/kotlinDsl/configuring-tasks-spring-boot/groovy/build.gradle
