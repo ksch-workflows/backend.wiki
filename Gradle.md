@@ -1,0 +1,1 @@
+- https://docs.spring.io/spring-boot/docs/2.4.5/gradle-plugin/reference/htmlsingle/
